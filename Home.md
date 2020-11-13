@@ -1,1 +1,1 @@
-O pensamento oblíquuo
+O pensamento oblíquo
