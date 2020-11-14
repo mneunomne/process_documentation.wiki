@@ -10,4 +10,4 @@ The goal of this presentation is not to impress, not to score any sort of points
 - Something that is somehow interactive, create an experience of language, an experience of sound where one does not solely listen.
 - Recursion, a simple method that can act on itself. “Recursion is the process a procedure goes through when one of the steps of the procedure involves invoking the procedure itself.”
 
-[Serpente Alquímica](https://github.com/mneunomne/process_documentation/blob/main/Serpiente_alquimica.jpg?raw=true)
+![Serpente Alquímica](https://github.com/mneunomne/process_documentation/blob/main/Serpiente_alquimica.jpg?raw=true)
